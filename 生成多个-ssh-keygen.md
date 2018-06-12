@@ -7,7 +7,7 @@
     // gitlab 邮箱 
     ssh-keygen -t rsa -C "yourmail@gmail.com" 
 
->! 注意这里不想每次都权限验证不要输密码 不要密码 不要密码！
+> **注意这里不想每次都权限验证不要输密码 不要密码 不要密码！**
 
 这里不要无脑回车 第一个对话的时候写一个名字 例如：id_rsa_github, id_rsa_gitlab
 
